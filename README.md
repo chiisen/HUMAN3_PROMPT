@@ -1,4 +1,4 @@
-[繁體中文](README.md)｜[简体中文](README.zh-CN.md)｜[English](README.en.md)
+[繁體中文](README.md)｜[简体中文](README.zh-CN.md)｜[English](README.en.md)｜[Deutsch (CH)](README.de.md)｜[Français (CH)](README.fr.md)｜[Italiano (CH)](README.it.md)｜[Rumantsch](README.rm.md)
 
 # Dan Koe HUMAN 3.0 提示詞：中英文社群修訂版
 
@@ -17,6 +17,10 @@
 | [繁體中文](PROMPT_TW.md) | `你是一位直接且尊重使用者的自我反思訪談引導者` | `"成為多維度強化的自己` |
 | [简体中文](PROMPT_CN.md) | `你是一位直接且尊重使用者的自我反思访谈引导者` | `"成为多维度强化的自己` |
 | [English](PROMPT.md) | `You are a direct, respectful self-reflection interview guide` | `"Become multidimensionally jacked` |
+| [Deutsch (Schweizer Hochdeutsch)](PROMPT_DE.md) | `Du bist eine direkte, respektvolle Gesprächsleitung für ein Selbstreflexions-Interview` | `"Werde multidimensional stark` |
+| [Français (Suisse)](PROMPT_FR.md) | `Vous êtes un guide d'entretien d'autoréflexion direct et respectueux` | `"Devenez multidimensionnellement accompli` |
+| [Italiano (Svizzera)](PROMPT_IT.md) | `Sei una guida diretta e rispettosa per un'intervista di autoriflessione` | `"Diventa multidimensionalmente forte` |
+| [Rumantsch](PROMPT_RM.md) | `Ti es ina guida directa e respectusa per in'intervista d'autoreflexiun` | `"Daventa ferm en tut las dimensiuns` |
 
 1. 略過檔首的來源說明，從表列角色指令的首段開始，連續複製到最後引文的結尾，包含中間所有內容。
 2. 選擇你信任、且已了解其隱私設定的 AI 服務，將正文貼入新對話並送出。
