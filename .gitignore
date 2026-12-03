@@ -1,2 +1,9 @@
 __pycache__/
 *.py[cod]
+
+# 本機程式碼索引
+/.codegraph/
+
+# 共用 Project Memory 事件紀錄
+/.projectmem/*
+!/.projectmem/events.jsonl
