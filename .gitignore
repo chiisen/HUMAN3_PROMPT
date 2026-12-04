@@ -4,6 +4,17 @@ __pycache__/
 # 本機程式碼索引
 /.codegraph/
 
-# 共用 Project Memory 事件紀錄
-/.projectmem/*
-!/.projectmem/events.jsonl
+# pjm 預設只排除原始日誌與本機再生檔。
+# plan.md、PROJECT_MAP.md、summary.md、issues/ 仍進版控。
+
+# 只追加的原始事件（issue、attempt、fix、decision、note）。summary.md 由它重生。
+.projectmem/events.jsonl
+
+# pjm watch 的單例鎖定。記錄背景監看行程的 PID。
+.projectmem/watch.pid
+
+# pjm watch 的執行輸出。監看檔案頻繁修改並寫回事件。
+.projectmem/watch.log
+
+# 程式結構快取。由原始碼重生，供 Project Map 畫面使用，不寫入記憶事件。
+.projectmem/structure.json
